@@ -1,0 +1,15 @@
+{
+  "name": "chat-backend-public",
+  "version": "1.0.0",
+  "description": "A WebSocket and web server for the TempChat app.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "ws": "^8.14.2",
+    "express": "^4.18.2"
+  }
+}
